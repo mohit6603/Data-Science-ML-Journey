@@ -1,0 +1,16 @@
+2026-06-11 23:08:55 - ArithematicApp - DEBUG - addition of 10 plus 5 : 15
+2026-06-11 23:08:55 - ArithematicApp - DEBUG - sub of 10 minus 5 : 5
+2026-06-11 23:08:55 - ArithematicApp - DEBUG - product of 10 and 5 : 50
+2026-06-11 23:08:55 - ArithematicApp - DEBUG - divison of 10 by 5 : 2
+2026-06-11 23:09:09 - ArithematicApp - DEBUG - addition of 10 plus 5 : 15
+2026-06-11 23:09:09 - ArithematicApp - DEBUG - sub of 10 minus 5 : 5
+2026-06-11 23:09:09 - ArithematicApp - DEBUG - product of 10 and 5 : 50
+2026-06-11 23:09:09 - ArithematicApp - DEBUG - divison of 10 by 5 : 2
+2026-06-11 23:15:01 - ArithematicApp - DEBUG - addition of 10 plus 5 : 15
+2026-06-11 23:15:01 - ArithematicApp - DEBUG - sub of 10 minus 5 : 5
+2026-06-11 23:15:01 - ArithematicApp - DEBUG - product of 10 and 5 : 50
+2026-06-11 23:15:01 - ArithematicApp - DEBUG - divison of 10 by 5 : 2
+2026-06-11 23:15:54 - ArithematicApp - DEBUG - addition of 10 plus 5 : 15
+2026-06-11 23:15:54 - ArithematicApp - DEBUG - sub of 10 minus 5 : 5
+2026-06-11 23:15:54 - ArithematicApp - DEBUG - product of 10 and 5 : 50
+2026-06-11 23:15:54 - ArithematicApp - ERROR - divison by zero error

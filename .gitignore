@@ -13,7 +13,7 @@ __pycache__/
 .DS_Store
 
 # Logs
-*.log
+*.loggit status
 
 # SQLite journals
 *.db-journal

@@ -1,0 +1,41 @@
+
+cd "/Users/mohitpatle/Library/CloudStorage/OneDrive-RelianceFoundationInstitutionofEducationandResearch/DataScience"
+
+pwd
+
+git status
+
+git add .
+
+git add 21_ImbalanceDataset.ipynb
+
+git commit -m "Completed feature engineering on missing values"
+
+git push
+
+
+               Study
+                ↓
+               Code
+                ↓
+               Test
+                ↓
+            git status
+                ↓
+            git add .
+                ↓
+            git commit -m "Meaningful message"
+                ↓
+            git push
+
+
+
+aim:
+Initial commit
+Completed NumPy basics
+Practiced Pandas data cleaning
+Implemented missing value handling
+Applied feature scaling techniques
+Built first linear regression model
+Compared linear and logistic regression
+Implemented decision tree classifier

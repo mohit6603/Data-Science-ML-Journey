@@ -1,0 +1,10 @@
+2026-06-09 00:39:54 - root - DEBUG - this is a debug message
+2026-06-09 00:39:54 - root - INFO - this is a info message
+2026-06-09 00:39:54 - root - WARNING - this is a warning message
+2026-06-09 00:39:54 - root - ERROR - this is a error message
+2026-06-09 00:39:54 - root - CRITICAL - this is a critical message
+2026-06-09 00:47:19 - root - INFO - Addition started
+2026-06-09 00:47:19 - root - INFO - First number: 10
+2026-06-09 00:47:19 - root - INFO - Second number: 20
+2026-06-09 00:47:19 - root - INFO - Result: 30
+2026-06-09 00:47:19 - root - INFO - Addition completed
